@@ -1,0 +1,26 @@
+# Bitcoin Price Tomorrow: One Number, One Reason — make.fun entry
+
+![make.fun](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f.svg)
+![Rank](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/alaminishak280-svg/bitcoin-price-tomorrow-number/rank.svg)
+![Reward](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/alaminishak280-svg/bitcoin-price-tomorrow-number/reward.svg)
+
+Entry for the [Bitcoin Price Tomorrow: One Number, One Reason](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f) bounty on [make.fun](https://make.fun).
+
+## The call
+
+> $45,300 - today's 17% quantum-panic flush to $41,666 liquidated $3.79B of longs and left an exhausted cascade, so short-covering snaps BTC back to the broken $45,000 shelf by the 00:00 UTC close.
+
+One exact Bitcoin price in USD for the Binance BTC/USDT daily close at 00:00 UTC on 2026-12-07, plus one sentence of reasoning.
+
+## How it works
+
+`main.py` (Python standard library only, deterministic, no network) writes the call to `/output/entry.txt`.
+
+```sh
+python3 main.py
+cat /output/entry.txt
+```
+
+## Research behind the call
+
+On 5 December 2026 Bitcoin crashed about 17% in 24 hours, falling from above $52,000 to an intraday low near $41,666 on major exchanges, with roughly $3.79B in forced liquidations across crypto derivatives markets as quantum-computing fears triggered the sell-off. The price bounced to around $42,400 after the flush. The call is that the forced-selling cascade is exhausted and short-covering lifts BTC back to the broken $45,000 level by the next daily close.
